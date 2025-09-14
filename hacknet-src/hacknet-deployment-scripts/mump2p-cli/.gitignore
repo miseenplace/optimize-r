@@ -1,0 +1,23 @@
+/mump2p
+/mump2p-linux
+/mump2p-mac
+
+/sim
+
+# IDE
+.idea
+.vscode
+
+.DS_Store
+
+app_conf.yml
+!app_conf_docker.yml.sample
+cover.out
+
+# build
+dist
+
+.env
+
+# Temporary files and directories
+temp/

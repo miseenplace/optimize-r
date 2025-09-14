@@ -1,0 +1,29 @@
+# CONFIG c
+# HTTP server settings
+http_port: ":8080"
+grpc_port: ":50051"
+subscriber_threshold: 1 # 0.1 - 1 (1-100%)
+cluster_id: "proxy_c"
+
+# logging settings (default: info, debug, verbose, production)
+log_level: debug
+
+# Authentication settings
+enable_auth: false
+auth0_domain: "your-domain.auth0.com"
+auth0_audience: "your-api-audience"
+
+# P2P nodes configuration
+p2p_nodes:
+  # PORT of sidecar
+  - "34.169.188.85:33212" # us-west1-hackathon-team-03-cluster-c-2
+  - "34.84.132.29:33212" # asia-northeast1-hackathon-team-03-cluster-c-2
+  - "34.86.112.80:33212" # us-east4-hackathon-team-03-cluster-c-2
+  - "34.40.191.181:33212" # australia-southeast1-hackathon-team-03-cluster-c-1
+  - "34.40.203.128:33212" # australia-southeast1-hackathon-team-03-cluster-c-2
+  - "35.242.169.74:33212" # europe-west2-hackathon-team-03-cluster-c-2
+  - "34.159.195.214:33212" # europe-west3-hackathon-team-03-cluster-c-1
+  - "35.246.159.226:33212" # europe-west3-hackathon-team-03-cluster-c-2
+
+# Minimum CLI version required for clients (e.g. v0.0.1-rc3)
+minimum_cli_version: "v0.0.1-rc3"
